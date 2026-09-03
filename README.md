@@ -1,10 +1,10 @@
-# 📦 Java — Estruturas de Condição
+# Java — Estruturas de Condição
 
 > Projetos práticos desenvolvidos durante o aprendizado de Java, com foco em lógica de negócio real e aplicações de back-end.
 
 ---
 
-## 🚀 Sobre o repositorio
+## Sobre o repositorio
 
 Este repositório reúne 6 projetos desenvolvidos com **Java**, aplicando estruturas de condição (`if`, `else if`, `else`) em cenários do mundo real — como sistemas financeiros, e-commerce e seguros.
 
@@ -12,7 +12,7 @@ Cada projeto simula uma regra de negócio real, do tipo que aparece em sistemas 
 
 ---
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - JAVA
 - Scanner (entrada de dados via terminal)
@@ -20,9 +20,9 @@ Cada projeto simula uma regra de negócio real, do tipo que aparece em sistemas 
 
 ---
 
-## 📁 Projetos
+## Projetos
 
-### 1. 🏧 Simulador de Caixa Eletrônico
+### 1. Simulador de Caixa Eletrônico
 
 
 O programa recebe um valor de saque e calcula automaticamente a menor quantidade de cédulas necessária para compor esse valor, usando as notas de R$ 200, R$ 100, R$ 50, R$ 20 e R$ 10.
@@ -47,7 +47,7 @@ Cédulas de 10: 1
 
 ---
 
-### 2. 🚚 Sistema de Frete
+### 2.Sistema de Frete
 
 O programa recebe a região do Brasil, o peso do produto em kg e o valor total do pedido. Com base nesses dados, calcula o valor do frete multiplicando o peso pelo preço por kg de cada região, e aplica automaticamente um desconto de 20% no frete quando o valor do pedido ultrapassa R$ 300,00.
 
@@ -80,7 +80,7 @@ Prazo de entrega: 7 dias
 
 ---
 
-### 3. 💳 Aprovação de Crédito
+### 3.Aprovação de Crédito
 
 O programa simula um motor de aprovação de crédito bancário. Ele recebe a renda mensal do solicitante, o valor do crédito desejado, o score de crédito e se possui dívidas ativas. Com base nesses dados, retorna se o crédito foi aprovado, aprovado com restrição ou negado.
 
@@ -110,7 +110,7 @@ Resultado: Aprovado
 
 ---
 
-### 4. 🏷️ Calculadora de Desconto de Loja
+### 4.Calculadora de Desconto de Loja
 
 O programa calcula o desconto final de uma compra com base em três fatores que se acumulam: a categoria de fidelidade do cliente (bronze, prata ou ouro), se é o aniversário do cliente e se o valor da compra ultrapassa R$ 500,00.
 
@@ -142,7 +142,7 @@ Total a pagar: R$ 420,00
 
 ---
 
-### 5. 🚗 Mini Motor de Regras de Seguro
+### 5.Mini Motor de Regras de Seguro
 
 O programa classifica o perfil de risco de um segurado e define o valor da apólice com base em quatro fatores: idade, tipo de veículo, histórico de acidentes e localização (capital ou interior). Cada fator contribui com uma pontuação, e a soma total define se o perfil é de risco baixo, médio ou alto.
 
@@ -183,7 +183,7 @@ Valor da apólice: R$ 4.000,00
 
 ---
 
-### 6. 📦 Sistema de Classificação de Pedidos
+### 6. Sistema de Classificação de Pedidos
 
 O programa simula o motor de decisão de um sistema de e-commerce. Ele recebe o status do pedido, a forma de pagamento e a disponibilidade de estoque, e define automaticamente qual deve ser o próximo passo no fluxo do pedido.
 
@@ -209,11 +209,5 @@ Status: novo | Pagamento: pix | Estoque: sim
 
 Próximo passo: Separar pedido
 ```
-
----
-
-
-
-## 👨‍💻 Autor
 
 Feito por **Isaque Costa da Cunha** durante o aprendizado de Java Back-end.
